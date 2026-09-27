@@ -13,7 +13,7 @@ A web-based metronome that supports multiple time signatures and tempo changes w
 
 ## Usage
 
-Visit [https://christorng.github.io/MultistepMetronome/](https://christorng.github.io/MultistepMetronome/) to use the metronome.
+Visit [https://christorng.idv.tw/MultistepMetronome/](https://christorng.idv.tw/MultistepMetronome/) to use the metronome.
 
 1. The first number shows the current measure
 2. The second number shows the current beat
