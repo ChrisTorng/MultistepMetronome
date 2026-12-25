@@ -1,5 +1,7 @@
 # Multistep Metronome
 
+![Project preview](docs/project-preview.webp)
+
 A web-based metronome that supports multiple time signatures and tempo changes within a song. Perfect for practicing complex musical pieces with varying time signatures and tempos.
 
 ## Features
